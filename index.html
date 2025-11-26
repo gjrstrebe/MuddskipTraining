@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muddskip Certified Finisher Program - Digital Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply Inter font family */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Custom Scrollbar for Chrome, Safari and Opera */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #888; 
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555; 
+        }
+        /* Custom class to create space for the sticky header when jumping to an anchor */
+        .scroll-mt-36 {
+            scroll-margin-top: 9rem; /* 144px to clear the sticky header */
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'union-blue': '#004c99',
+                        'accent-orange': '#ff6600',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Sticky Navigation & Header -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg border-b border-gray-200">
+        <!-- Top Bar -->
+        <div class="bg-union-blue text-white py-2 text-center">
+            <p class="text-xs md:text-sm font-medium tracking-wide uppercase">The Next Standard in Union Drywall Finishing</p>
+        </div>
+        
+        <!-- Navigation Menu -->
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <!-- Logo / Title -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="text-xl md:text-2xl font-black text-union-blue tracking-tighter uppercase leading-none">
+                        Muddskip<br><span class="text-accent-orange text-lg md:text-xl">Certified</span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Nav Links -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-union-blue hover:bg-gray-50 px-3 py-2 rounded-md text-sm font-bold transition-colors">Home</a>
+                    <a href="#training" class="text-gray-600 hover:text-union-blue hover:bg-gray-50 px-3 py-2 rounded-md text-sm font-bold transition-colors">Training & Curriculum</a>
+                    <a href="#value" class="text-gray-600 hover:text-union-blue hover:bg-gray-50 px-3 py-2 rounded-md text-sm font-bold transition-colors">Value Proposition</a>
+                    <a href="#contact" class="bg-accent-orange text-white hover:bg-orange-700 px-4 py-2 rounded-full text-sm font-bold transition-transform transform hover:scale-105 shadow-md">Next Steps</a>
+                </nav>
+
+                <!-- Mobile Menu Button (Simple implementation) -->
+                <div class="md:hidden flex items-center">
+                    <a href="#contact" class="text-accent-orange font-bold text-sm mr-4">Contact</a>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Secondary Nav (Horizontal Scroll) -->
+        <div class="md:hidden overflow-x-auto whitespace-nowrap bg-gray-50 border-t border-gray-200 py-3 px-4 flex space-x-6 text-sm">
+            <a href="#home" class="text-union-blue font-bold">Home</a>
+            <a href="#training" class="text-gray-600">Training</a>
+            <a href="#value" class="text-gray-600">Value Prop</a>
+            <a href="#contact" class="text-gray-600">Next Steps</a>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-20 md:space-y-32">
+
+        <!-- SECTION 1: HOME (#home) - Added scroll-mt-36 -->
+        <section id="home" class="scroll-mt-36">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-union-blue mb-6 tracking-tight">
+                    The <span class="text-accent-orange">Wet-on-Wet</span> Revolution
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    This program is a strategic partnership designed to integrate high-efficiency finishing techniques into the union's training framework. By mastering the Muddskip additive, union members will boost productivity and reinforce the union's competitive edge.
+                </p>
+            </div>
+
+            <!-- "Why Certify?" Featured Box -->
+            <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden transform hover:-translate-y-1 transition-transform duration-300">
+                <div class="bg-gradient-to-r from-union-blue to-blue-800 p-6">
+                    <h2 class="text-2xl font-bold text-white flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-accent-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        Why Certify?
+                    </h2>
+                </div>
+                <div class="p-8">
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        The <strong class="text-union-blue">Muddskip Certified Finisher</strong> designation guarantees expertise in a technique that allows for <strong class="text-accent-orange font-bold">multiple coats in hours, not days</strong>, effectively eliminating bottlenecks and ensuring the highest finish quality.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-union-blue">
+                    <h3 class="font-bold text-lg mb-2 text-gray-900">Future-Proof Skills</h3>
+                    <p class="text-gray-600 text-sm">Train members in cutting-edge material science.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-accent-orange">
+                    <h3 class="font-bold text-lg mb-2 text-gray-900">Increase ROI</h3>
+                    <p class="text-gray-600 text-sm">Deliver immediate productivity gains for signatory contractors.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-union-blue">
+                    <h3 class="font-bold text-lg mb-2 text-gray-900">Enhance Safety</h3>
+                    <p class="text-gray-600 text-sm">Reduce sanding time and associated physical strain.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#training" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-union-blue hover:bg-blue-800 md:text-lg transition-colors shadow-lg">
+                    View Full Curriculum
+                    <svg class="ml-2 -mr-1 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <!-- SECTION 2: TRAINING (#training) - Added scroll-mt-36 -->
+        <section id="training" class="scroll-mt-36">
+            <div class="mb-10">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Training & Certification Model</h2>
+                <div class="h-1 w-20 bg-accent-orange rounded"></div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden mb-10">
+                <div class="p-6 bg-gray-50 border-b border-gray-100">
+                    <h3 class="text-xl font-bold text-union-blue">Seamless Integration</h3>
+                    <p class="text-gray-600 mt-1">The program modifies the existing Apprenticeship and Journeyperson Upgrading structure for efficient adoption.</p>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-union-blue text-white text-sm uppercase tracking-wider">
+                                <th class="p-4 font-semibold">Program Type</th>
+                                <th class="p-4 font-semibold">Time Commitment</th>
+                                <th class="p-4 font-semibold">Assessment</th>
+                                <th class="p-4 font-semibold">Outcome</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 text-sm md:text-base">
+                            <tr class="hover:bg-blue-50 transition-colors">
+                                <td class="p-4 font-bold text-gray-900">Journeyperson Upgrading</td>
+                                <td class="p-4 text-gray-600">20–40 Hours (Total)</td>
+                                <td class="p-4 text-gray-600">Written Quiz + Hands-on Lab</td>
+                                <td class="p-4 font-bold text-accent-orange">Certified Finisher Card</td>
+                            </tr>
+                            <tr class="hover:bg-blue-50 transition-colors">
+                                <td class="p-4 font-bold text-gray-900">Apprenticeship Module</td>
+                                <td class="p-4 text-gray-600">Integrated into RTI hours</td>
+                                <td class="p-4 text-gray-600">Written Quiz + OJL Sign-off</td>
+                                <td class="p-4 text-gray-600">Apprenticeship Certificate</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Core Curriculum: 8-Hour Lab</h3>
+                    <p class="text-gray-600 mb-6">The primary focus is practical mastery of the wet-on-wet technique.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-union-blue text-white flex items-center justify-center text-xs font-bold mt-0.5">1</span>
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-900">Theory & Safety</p>
+                                <p class="text-sm text-gray-600">SDS Review, Proper PPE, and Written Assessment.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-union-blue text-white flex items-center justify-center text-xs font-bold mt-0.5">2</span>
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-900">Material Science</p>
+                                <p class="text-sm text-gray-600">Achieving correct viscosity and mastering the trowel drop test.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="flex-shrink-0 h-6 w-6 rounded-full bg-union-blue text-white flex items-center justify-center text-xs font-bold mt-0.5">3</span>
+                            <div class="ml-4">
+                                <p class="font-bold text-gray-900">Wet-on-Wet Mastery</p>
+                                <p class="text-sm text-gray-600">Identifying "touch dry" stage and applying second coats.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-lg font-bold text-union-blue mb-4">Quality Control & Sign-off</h3>
+                    <p class="text-gray-700 text-sm mb-4">
+                        Certification requires passing both the written and practical exams, verifiable via a formal Certification Checklist signed by the Lead Instructor.
+                    </p>
+                    <div class="bg-white p-4 rounded border border-gray-300 shadow-sm">
+                        <div class="flex items-center mb-2">
+                            <div class="w-4 h-4 rounded-full border-2 border-green-500 mr-2 bg-green-500"></div>
+                            <span class="text-sm font-bold text-gray-800">Practical Skills Assessment</span>
+                        </div>
+                        <p class="text-xs text-gray-500 ml-6">Must achieve minimum 80% score.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <!-- SECTION 3: VALUE (#value) - Added scroll-mt-36 -->
+        <section id="value" class="scroll-mt-36">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Value Proposition</h2>
+                <p class="text-lg text-gray-600">Investing in Excellence: A Career and Profit Advantage</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- For Members -->
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+                    <div class="bg-blue-50 p-6 border-b border-blue-100">
+                        <h3 class="text-2xl font-bold text-union-blue flex items-center">
+                            <span class="text-3xl mr-3">👷</span> For Union Members
+                        </h3>
+                        <p class="text-blue-800 text-sm font-medium mt-1">The Career Advantage</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Career Diversification:</strong> New "Skipper Expert" supervisory roles.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Max Earning Potential:</strong> In-demand certification attracts higher pay.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Reduced Strain:</strong> Minimal to <span class="text-green-600 font-bold">zero sanding</span> protects health.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- For Contractors -->
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl transition-shadow duration-300">
+                    <div class="bg-orange-50 p-6 border-b border-orange-100">
+                        <h3 class="text-2xl font-bold text-accent-orange flex items-center">
+                            <span class="text-3xl mr-3">💼</span> For Contractors
+                        </h3>
+                        <p class="text-orange-800 text-sm font-medium mt-1">The ROI Advantage</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Accelerated Timelines:</strong> Cut days off schedules; increase turnover.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Guaranteed Quality:</strong> Fewer callbacks and higher client satisfaction.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mt-1 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                <span class="text-gray-700"><strong>Market Share:</strong> A certified competitive edge over non-union.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <!-- SECTION 4: CONTACT (#contact) - Added scroll-mt-36 -->
+        <section id="contact" class="scroll-mt-36 pb-20">
+            <div class="bg-union-blue text-white rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden">
+                <!-- Decorative Circles -->
+                <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-white opacity-10"></div>
+                <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-40 h-40 rounded-full bg-accent-orange opacity-20"></div>
+
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-6">Ready to Transform?</h2>
+                    <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-2xl">
+                        We are ready to work with your Union Local or District Council to launch a pilot program immediately.
+                    </p>
+
+                    <div class="bg-white text-gray-800 rounded-xl p-6 md:p-8 shadow-lg max-w-lg mx-auto md:mx-0">
+                        <h3 class="text-accent-orange font-bold text-xl mb-4 uppercase tracking-wide">Launch Plan</h3>
+                        <ol class="space-y-4">
+                            <li class="flex">
+                                <span class="font-bold text-union-blue mr-2">1.</span>
+                                <span><strong>Review & Approval:</strong> Leadership reviews proposal.</span>
+                            </li>
+                            <li class="flex">
+                                <span class="font-bold text-union-blue mr-2">2.</span>
+                                <span><strong>Pilot Program:</strong> Select one hall for initial course.</span>
+                            </li>
+                            <li class="flex">
+                                <span class="font-bold text-union-blue mr-2">3.</span>
+                                <span><strong>Trainer Certification:</strong> Certify local instructors.</span>
+                            </li>
+                            <li class="flex">
+                                <span class="font-bold text-union-blue mr-2">4.</span>
+                                <span><strong>Full Rollout:</strong> Integrate across all centers.</span>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="mt-10 md:flex md:justify-between md:items-end">
+                        <div class="mb-6 md:mb-0">
+                            <h4 class="text-blue-200 font-semibold mb-2">PARTNERSHIP CONTACT</h4>
+                            <p class="text-2xl font-bold">[Your Contact Name]</p>
+                            <p class="text-lg">[Your Email Address]</p>
+                            <p class="text-lg">[Your Phone Number]</p>
+                        </div>
+                        <div class="bg-white bg-opacity-10 p-4 rounded-lg border border-blue-400 border-opacity-30 backdrop-blur-sm max-w-xs">
+                            <p class="text-sm italic font-medium">
+                                "The union invests in you. We build skills that last. We build careers that grow."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center text-sm">
+        <p>&copy; 2024 Muddskip Certified Finisher Program. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
